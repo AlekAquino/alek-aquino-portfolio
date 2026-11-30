@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#05070a">
+  <title>Press kit | OriOhm</title>
+  <link rel="icon" href="../media/oriohm-logo-black.webp" type="image/webp">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #f6f8fb; background: #05070a; font: 1rem/1.55 Inter,Arial,sans-serif; }
+    main { max-width: 48rem; margin: 0 auto; padding: clamp(2rem,8vw,6rem) 1.5rem; }
+    h1 { margin: 2.5rem 0 .5rem; font-size: clamp(2.5rem,8vw,4.5rem); line-height: 1.1; }
+    a { color: #a9f7ff; }
+    .button { display: inline-block; margin-top: .75rem; padding: .8rem 1.15rem; border-radius: 4px; color: #05070a; background: #4ce8ff; text-decoration: none; font-weight: 700; }
+  </style>
+  <link rel="stylesheet" href="../liquid-glass.css">
+  <style>
+    [hidden]{display:none!important}
+    .kit-entry input,.kit button{font:inherit;border-radius:5px;padding:.7rem 1rem}
+    .kit-entry input{color:white;border:1px solid #67818d}
+    .kit button{border:0;background-color:#4ce8ff;color:#05070a;font-weight:700;cursor:pointer}
+    button:disabled{cursor:wait;opacity:.7}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:1rem}
+    .grid img,.grid video{width:100%;display:block}
+    .grid img{height:185px;object-fit:contain;background:#101620}
+    .grid figure{margin:0}.grid figcaption{margin:.4rem 0 1rem}
+    #docs{padding-left:1.2rem}#docs li{margin:.5rem 0}
+    #zip-ready{display:inline-block;margin:.5rem}
+  </style>
+  <script defer src="kit.js"></script>
+</head>
+<body>
+  <main class="kit">
+    <a href="../">← Voltar ao site</a>
+    <h1>Press kit</h1>
+    <form id="access">
+      <p>Use o código recebido da <a href="https://wa.me/554899499433" target="_blank" rel="noopener">agenda do OriOhm</a>.</p>
+      <label for="codigo">Código de acesso</label>
+      <div class="kit-entry"><input id="codigo" type="password" maxlength="64" required autocomplete="off" spellcheck="false"><button>Entrar</button></div>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+    <section id="materials" hidden aria-label="Materiais oficiais">
+      <button id="download" type="button">Baixar press kit completo</button>
+      <small>ZIP · 355 MB</small>
+      <a id="zip-ready" hidden download="OriOhm-presskit.zip">Salvar ZIP</a>
+      <h2>Fotos e logos</h2><div class="grid" id="photos"></div>
+      <h2>Vídeos</h2><div class="grid" id="videos"></div>
+      <h2>Documentos</h2><ul id="docs"></ul>
+    </section>
+  </main>
+</body>
+</html>

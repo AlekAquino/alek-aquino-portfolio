@@ -1,0 +1,128 @@
+/* Acabamento compartilhado entre a página do artista e o press kit. */
+
+:root {
+  --glass-light: linear-gradient(137deg, rgba(255,255,255,.22), rgba(255,255,255,.025) 24%, transparent 59%, rgba(76,232,255,.09));
+  --glass-edge: inset 0 1px 0 rgba(255,255,255,.4), inset 1px 0 0 rgba(190,241,255,.16), inset 0 -1px 0 rgba(104,164,188,.22);
+  --glass-filter: blur(10px) saturate(120%);
+}
+
+:is(.site-header,.site-footer,.button,.menu-toggle,.video-toggle,.hero-stat,.training,.timeline-item,.project-card,.media-main,.media-small,.media-label,.vertical-video,.vertical-copy,.gallery-item,.residency-item,.instagram-float,.lightbox-close,.lightbox-image,.about-visual,.kit input,.kit button,.kit .grid a,.kit video,.kit .grid img) {
+  background-image: var(--glass-light);
+  box-shadow: var(--glass-edge);
+  -webkit-backdrop-filter: var(--glass-filter);
+  backdrop-filter: var(--glass-filter);
+}
+.project-card.featured {
+  background-color: #09111a;
+  background-image: var(--glass-light),radial-gradient(circle at 85% 12%,rgba(140,108,255,.5),transparent 35%),linear-gradient(145deg,#09111a,#020305);
+}
+.project-card .project-logo {
+  width: 100%;
+  aspect-ratio: 2.38;
+  object-fit: contain;
+  margin-bottom: 30px;
+}
+.site-header {background-color:rgba(5,7,10,.54)}
+.project-card:not(.featured) {background-color:rgba(255,255,255,.75)}
+
+
+:focus-visible {outline:3px solid #4ce8ff;outline-offset:3px;box-shadow:0 0 0 5px #082733,var(--glass-edge)}
+
+@media(max-width:980px){.menu-open .nav{background:var(--glass-light),rgba(5,7,10,.94);box-shadow:var(--glass-edge);backdrop-filter:var(--glass-filter)}}
+
+.menu-toggle span,.menu-toggle::before,.menu-toggle::after,.signal::before,.timeline-item::before {box-shadow:var(--glass-edge),0 0 6px rgba(76,232,255,.32)}
+.brand img,.hi-logo,.hero-logo,.footer-shell img {filter:drop-shadow(0 1px 1px rgba(172,240,255,.24))}
+.residency-item .number,.project-index,.signal {text-shadow:0 1px 1px rgba(112,211,235,.25)}
+
+section[id] {scroll-margin-top:78px}
+
+.media-label {background-image:linear-gradient(145deg,rgba(255,255,255,.085),transparent 60%)}
+
+.button:not(.button-outline),.instagram-float,.kit button {background-image:linear-gradient(155deg,rgba(255,255,255,.48),transparent 32%,rgba(255,255,255,.08) 68%,rgba(76,232,255,.18))}
+
+@media(hover:hover){.gallery-item:hover,.project-card:hover {box-shadow:var(--glass-edge),0 12px 32px rgba(16,54,73,.16)}}
+
+@media(prefers-reduced-transparency:reduce) {
+  *,*::before,*::after {backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+  .site-header,.site-header.scrolled,.menu-open .nav {background:#090e14}
+  .project-card:not(.featured) {background:#fff}
+}
+
+.media-main,.media-small,.vertical-video,.gallery-item,.about-visual,.lightbox-image,.kit .grid img,.kit video {backdrop-filter:none;-webkit-backdrop-filter:none}
+.about-visual {background-image:var(--glass-light),radial-gradient(circle at 52% 42%,rgba(76,232,255,.46),transparent 40%),linear-gradient(145deg,#d5e2e9,#a5b4c0)}
+
+
+/* A luz acompanha o recorte da mídia sem cobrir seus controles. */
+.gallery-item,.media-main,.media-small,.vertical-video,.kit .grid a {position:relative}
+.gallery-item::before,.media-main::after,.media-small::after,.vertical-video::after,.kit .grid a::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  border-radius:inherit;
+  box-shadow:inset 1px 1px 1px rgba(255,255,255,.44),inset -1px -1px 1px rgba(82,201,230,.28);
+  background:linear-gradient(122deg,rgba(255,255,255,.085),transparent 12%);
+  z-index:1;
+}
+.kit {background:radial-gradient(ellipse at 90% 0%,rgba(76,232,255,.08),transparent 45%)}
+.kit input {background-color:rgba(20,35,43,.82)}
+.kit .grid img {display:block}
+.kit video {background-color:#101620}
+@media(forced-colors:active){:focus-visible{outline:2px solid Highlight}}
+
+
+.residency-list {
+  display: grid;
+  gap: 12px;
+  border-top: 0;
+}
+.residency-list .residency-item {
+  min-width: 0;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  gap: 12px;
+  padding: 20px clamp(14px, 2vw, 24px);
+  border: 1px solid rgba(169,221,233,.12);
+  border-radius: 18px;
+  background: linear-gradient(125deg, rgba(199,241,255,.075), rgba(117,154,197,.025) 65%);
+  box-shadow: inset 0 1px 0 rgba(224,247,255,.09);
+}
+.residency-item .place {color:#aab8c5}
+.residency-list .residency-item:is(:hover,:focus-visible) {border-color:rgba(115,221,236,.42)}
+@media (max-width:620px) {
+  .residency-list .residency-item {grid-template-columns:auto 1fr;row-gap:3px}
+}
+
+.kit-entry {display:flex;align-items:stretch;gap:10px;flex-wrap:wrap;margin-top:8px}
+.kit-entry input {box-sizing:border-box;min-width:0;width:min(100%,22rem)}
+.kit button,.kit .button {min-height:44px}
+.kit .grid {grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+@media(max-width:420px){.kit-entry>*{width:100%}.kit-entry input{width:100%}}
+
+.kit .grid img[src$="oriohm-logo-black.webp"] {background:#edf3f6}
+
+@media(max-width:980px) {
+  .hero .video-toggle {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    top:76px;
+    right:16px;
+    bottom:auto;
+    min-height:44px;
+  }
+}
+.about .section-kicker,.projects .section-kicker,.gallery .section-kicker {color:#075a69}
+
+.creator-credit {
+  display:flex;
+  width:fit-content;
+  align-items:center;
+  gap:6px;
+  margin:-8px max(92px, calc((100% - var(--page)) / 2)) 0 auto;
+  padding-bottom:16px;
+  color:#bdc7ce;
+  font-size:11px;
+  line-height:1.3;
+  opacity:.85;
+}
+.creator-credit img {object-fit:contain}
