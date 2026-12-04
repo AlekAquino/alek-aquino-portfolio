@@ -1,0 +1,13 @@
+/* Mídias da curadoria: dimensões preservadas, carregamento sob demanda. */
+.project-live-link{margin-top:20px}
+.is-curated .project-cover img{object-fit:contain}
+.portfolio-video-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:36px}
+.portfolio-video-grid .video-item.is-portrait{width:100%;max-width:420px;justify-self:center}
+.portfolio-video-grid .video-item.is-portrait video{aspect-ratio:9/16;max-height:740px}
+.portfolio-video-grid .video-item.is-landscape video{aspect-ratio:16/9;max-height:none}
+.portfolio-video-grid .video-item:only-child{grid-column:1/-1}
+.portfolio-video-grid .video-item.is-landscape:only-child{max-width:1000px;width:100%;justify-self:center}
+.case-intro-preview img{object-fit:contain}
+.project-info .project-live-link{font-size:.74rem;min-height:44px}
+@media(max-width:760px){.portfolio-video-grid{gap:30px 20px}.portfolio-video-grid .video-item.is-portrait video{max-height:none}}
+@media(max-width:540px){.portfolio-video-grid{grid-template-columns:1fr}.portfolio-video-grid .video-item.is-portrait{max-width:400px}}

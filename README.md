@@ -22,8 +22,8 @@ Para visualizar, executar `python -m http.server 8780 --bind 127.0.0.1` nesta pa
 e abrir http://127.0.0.1:8780/. Evitar abrir HTML por file://, pois os caminhos
 são relativos à raiz do domínio e há um módulo JavaScript local.
 
-Somente Hair Tempple tem site publicado confirmado. Os demais casos indicam sua
-condição de demonstração ou peça do portfólio. A galeria em `/portfolio/modelos/` apresenta os 21 modelos odontológicos. Os exemplos em
+Hair Tempple, NAZA Móveis e OriOhm têm links para seus sites publicados. Os estudos
+de interface preservados continuam identificados como demonstrações. A galeria em `/portfolio/modelos/` apresenta os 21 modelos odontológicos. Os exemplos em
 `/exemplos/odontologia/` abrem em nova guia. A escolha segue pelo WhatsApp, sem
 compra ou download. As demonstrações preservam noindex e dados fictícios.
 
@@ -43,3 +43,20 @@ Versão anterior à reformulação: commit `8fc889dad79e0b05164834233f56d9bfcbc8
 Restaurar por um novo commit de reversão após conferir o escopo, sem force push.
 
 WhatsApp: https://wa.me/5548991155774 · Instagram: https://www.instagram.com/alek.aquino/
+
+## Atualização do portfólio — 04/12/2026
+
+A seleção de 18 grupos foi reunida em 13 páginas de projeto para evitar repetição
+de marcas por formato. O portfólio contém essas páginas e quatro estudos anteriores,
+com filtros, busca e galerias. Foram integradas 35 imagens e nove prévias sem áudio,
+em WebP responsivo e vídeos WebM/MP4 com poster e carregamento sob demanda.
+
+NAZA integra site, processo e anúncios pet; Hair Tempple reúne site, proposta de
+extensões de marca, campanha, voucher e vídeo. REISATC reúne as assinaturas CAUÊ.
+Os novos projetos são NAZA, Altaxx e Sorya; OriOhm aponta para /oriohm/.
+As gravações de QA e variantes de motion rejeitadas saíram das apresentações.
+
+Competências aplicadas: alek-desenvolvedor-web orientou preservação da base e
+publicação no fluxo existente; arete-web-frontend-builder orientou HTML semântico,
+responsividade e mídias; agkit-webapp-testing orientou verificação de navegação,
+filtros, lightbox e reprodução. O site permanece HTML/CSS/JavaScript nativo.
