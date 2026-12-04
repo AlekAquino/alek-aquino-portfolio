@@ -48,7 +48,7 @@ WhatsApp: https://wa.me/5548991155774 · Instagram: https://www.instagram.com/al
 
 A seleção de 18 grupos foi reunida em 13 páginas de projeto para evitar repetição
 de marcas por formato. O portfólio contém essas páginas e quatro estudos anteriores,
-com filtros, busca e galerias. Foram integradas 35 imagens e nove prévias sem áudio,
+com filtros, busca e galerias. Foram integradas 35 imagens e nove prévias com player mudo por padrão, preservando as faixas de áudio originais,
 em WebP responsivo e vídeos WebM/MP4 com poster e carregamento sob demanda.
 
 NAZA integra site, processo e anúncios pet; Hair Tempple reúne site, proposta de
@@ -60,3 +60,10 @@ Competências aplicadas: alek-desenvolvedor-web orientou preservação da base e
 publicação no fluxo existente; arete-web-frontend-builder orientou HTML semântico,
 responsividade e mídias; agkit-webapp-testing orientou verificação de navegação,
 filtros, lightbox e reprodução. O site permanece HTML/CSS/JavaScript nativo.
+
+## Áudio original — correção de 04/12/2026
+
+Preservar o áudio original nos vídeos que o possuem. O atributo muted define apenas
+o estado inicial do player; controles permitem ativar o som. São cinco vídeos com
+áudio original e quatro originalmente sem faixa. MP4 conserva o bitstream AAC;
+WebM usa Opus a partir da mesma faixa. Não aplicar -an indiscriminadamente.
