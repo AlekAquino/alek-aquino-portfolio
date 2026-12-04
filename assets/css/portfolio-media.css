@@ -11,3 +11,15 @@
 .project-info .project-live-link{font-size:.74rem;min-height:44px}
 @media(max-width:760px){.portfolio-video-grid{gap:30px 20px}.portfolio-video-grid .video-item.is-portrait video{max-height:none}}
 @media(max-width:540px){.portfolio-video-grid{grid-template-columns:1fr}.portfolio-video-grid .video-item.is-portrait{max-width:400px}}
+/* Ampliação do acervo: loops opcionais e versões sonoras. */
+.soundtrack-picker{grid-column:1/-1;width:100%;max-width:620px;justify-self:center;padding:24px;border:1px solid #ffffff24;border-radius:18px;background:#ffffff08}
+.soundtrack-picker label{display:block;font-weight:700;margin-bottom:12px}
+.soundtrack-picker select{display:block;width:100%;min-height:48px;border:1px solid #d6b77980;border-radius:8px;padding:10px 14px;background:#141414;color:#f6f1e6;font:inherit}
+.soundtrack-picker .media-note{margin-top:12px}
+.soundtrack-picker + .video-item{grid-column:1/-1}
+.mascot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.mascot-item{margin:0;padding:24px;border:1px solid #ffffff24;border-radius:18px;background:#ffffff05}
+.mascot-stage{min-height:280px;display:grid;place-items:center;background:radial-gradient(ellipse,#fff1,transparent 70%)}
+.mascot-stage img{width:auto;height:auto;max-height:300px;max-width:100%;object-fit:contain}
+.mascot-item figcaption{text-align:center}.mascot-item h3{margin:20px 0}
+@media(max-width:600px){.mascot-grid{grid-template-columns:1fr}.soundtrack-picker{padding:18px}}

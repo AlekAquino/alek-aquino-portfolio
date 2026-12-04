@@ -67,3 +67,27 @@ Preservar o áudio original nos vídeos que o possuem. O atributo muted define a
 o estado inicial do player; controles permitem ativar o som. São cinco vídeos com
 áudio original e quatro originalmente sem faixa. MP4 conserva o bitstream AAC;
 WebM usa Opus a partir da mesma faixa. Não aplicar -an indiscriminadamente.
+
+## Ampliação revisada do acervo — 04/12/2026
+
+O portfólio passou a 25 projetos, com oito novos casos: Portella Wizz, South Golden,
+Secret PVT, Mobiliário em perspectiva, Identidades para odontologia, Montanha
+Celestial, Personagens e figurino e Mascotes em movimento. NAZA e OriOhm mantêm
+seus links diretos e ficam no início da listagem.
+
+A ampliação acrescenta 57 imagens, nove versões de vídeo e duas animações. Quatro
+artes tipográficas foram retiradas desta ampliação porque já apareciam no reel
+Altaxx publicado. Variantes de trilha do Secret PVT ficam em um único player.
+O conjunto integrado contém 92 imagens, 18 versões de vídeo e duas animações;
+essas contagens não multiplicam projetos por formato ou resolução.
+
+Todos os nove novos MP4 conservam os pacotes AAC originais, verificados por hash;
+WebM preserva a mesma fonte em Opus. Os players começam mudos e permitem ativar o
+som. Os quatro vídeos antigos sem áudio continuam respeitando a fonte original.
+Animações só iniciam por ação do visitante e têm botão de pausa.
+
+Estudos de marca, arte com geração assistida e protótipos estão identificados em
+suas páginas. South Golden não é apresentado como loja operando; Secret PVT
+credita a contribuição de edição sonora sobre animação fornecida. As interfaces
+Montanha Celestial são propostas visuais estáticas. Fontes locais, decisões e
+conversões ficam no índice de entrega fora do conteúdo público do site.
